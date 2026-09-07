@@ -1,0 +1,15 @@
+# Generated production media (large). Keep the seed development docs, drop the rest.
+productions/*/02_breakdown/
+productions/*/03_storyboard/
+productions/*/04_footage/
+productions/*/05_voice/
+productions/*/06_score/
+productions/*/07_edit/
+productions/*/ledger.json
+productions/*/cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/

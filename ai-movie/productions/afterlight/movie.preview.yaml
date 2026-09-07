@@ -1,0 +1,14 @@
+# AFTERLIGHT - zero-cost preview. Same film, offline mock providers, small frame.
+# aimovie -p productions/afterlight/movie.preview.yaml run
+title: Afterlight
+logline: >-
+  Nine years after a dust veil dimmed the sun, a deaf lighthouse engineer and the
+  salvaged weather-buoy AI she rebuilt must cross a frozen Atlantic to re-aim the
+  last orbital mirror before it falls, and before the world decides it prefers the dark.
+format: feature
+target_runtime_minutes: 95
+resolution: [640, 360]
+fps: 24
+workers: 6
+seed: 2081
+providers: {text: mock, image: mock, video: mock, voice: mock, music: mock}

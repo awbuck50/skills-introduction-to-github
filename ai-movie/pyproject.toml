@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aimovie"
+version = "0.1.0"
+description = "End-to-end pipeline for producing a full-length movie with generative AI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "anthropic>=1.0",
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+    "pillow>=10.0",
+    "imageio-ffmpeg>=0.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+aimovie = "aimovie.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["aimovie*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

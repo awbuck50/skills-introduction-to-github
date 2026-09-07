@@ -1,0 +1,407 @@
+{
+  "scenes": [
+    {
+      "number": 1,
+      "slugline": "INT. SKERRY LIGHT - LAMP ROOM - NIGHT",
+      "act": 1,
+      "summary": "Mara services the great lamp while Tolliver reads her the weather in flashing text. The lamp has not been lit for ships in years; it is an uplink dish now. She sleeps beside the machine that raised her, a photo of her mother on the console.",
+      "purpose": "Establish Mara's competence, her deafness, the private language with Tolliver, and the loneliness she calls routine.",
+      "characters": [
+        "Mara",
+        "Tolliver"
+      ],
+      "mood": "cold, intimate",
+      "location_prompt": "cramped Victorian lighthouse interior converted into a radio station, brass fittings, patched electronics, tungsten lamps, frost on the glass",
+      "target_minutes": 3.5
+    },
+    {
+      "number": 2,
+      "slugline": "EXT. SKERRY ROCK - DAWN",
+      "act": 1,
+      "summary": "A dawn that is barely lighter than night. Mara checks the ice moorings and the smashed transmitter dish, wrecked in last winter's storm. On the horizon, the pale coin of the sun. She does not look up; Tolliver does.",
+      "purpose": "Show the veil-world and the broken dish that makes the journey necessary.",
+      "characters": [
+        "Mara",
+        "Tolliver"
+      ],
+      "mood": "bleak, still",
+      "location_prompt": "black basalt rock in a frozen sea, ice pressure ridges, dim amber-brown veil daylight, a white lighthouse tower with a wrecked steel dish beside it",
+      "target_minutes": 2.5
+    },
+    {
+      "number": 3,
+      "slugline": "INT. SKERRY LIGHT - CONTROL ROOM - NIGHT",
+      "act": 1,
+      "summary": "A beacon arrives on the old Helios maintenance channel. Tolliver decodes it: Helios-7 is tumbling and will deorbit in forty days unless re-commanded with the master key, which is here, from a dish, which is not. The nearest dish big enough is the Faroe relay, three hundred kilometres across the frozen sea.",
+      "purpose": "Inciting incident. The mirror can be saved; only Mara can do it; she cannot do it from here.",
+      "characters": [
+        "Mara",
+        "Tolliver"
+      ],
+      "mood": "charged",
+      "location_prompt": "cramped Victorian lighthouse interior converted into a radio station, brass fittings, patched electronics, tungsten lamps, frost on the glass",
+      "target_minutes": 4.0
+    },
+    {
+      "number": 4,
+      "slugline": "INT. SKERRY LIGHT - WORKSHOP - NIGHT",
+      "act": 1,
+      "summary": "Mara bolts Tolliver onto a dog-sled with no dogs. They argue, in sign and flashing text, about whether this is a plan. Tolliver reveals it has been keeping a list of things that can kill you on sea ice. The list is long. She packs anyway.",
+      "purpose": "Decision to go. Deepen the partnership and set the tone of their humour.",
+      "characters": [
+        "Mara",
+        "Tolliver"
+      ],
+      "mood": "determined, funny",
+      "location_prompt": "cramped Victorian lighthouse interior converted into a radio station, brass fittings, patched electronics, tungsten lamps, frost on the glass",
+      "target_minutes": 3.0
+    },
+    {
+      "number": 5,
+      "slugline": "EXT. FROZEN SOUND - DAY",
+      "act": 1,
+      "summary": "The crossing begins. Mara hauls the sled across pressure ridges. Sound design is hers: near-silence, the felt thud of her boots. Tolliver narrates the ice like a nature documentary until she switches the speaker off and he continues on the lens ring.",
+      "purpose": "The scale of the journey; the world experienced through Mara's senses.",
+      "characters": [
+        "Mara",
+        "Tolliver"
+      ],
+      "mood": "vast, lonely",
+      "location_prompt": "endless sea ice under a dim brown sky, pressure ridges, low horizon, no sun direction",
+      "target_minutes": 3.5
+    },
+    {
+      "number": 6,
+      "slugline": "EXT. ICE CAMP - NIGHT",
+      "act": 1,
+      "summary": "Ivo's dog team finds them. He takes them for scavengers, then for lunatics when he learns the errand. He hates the array; his brother died building it. He shares his fire anyway, and stares at Tolliver like it owes him money.",
+      "purpose": "Introduce Ivo and the counter-argument: the sky already cost too much.",
+      "characters": [
+        "Mara",
+        "Tolliver",
+        "Ivo"
+      ],
+      "mood": "tense, then warm",
+      "location_prompt": "small fire in a windbreak of ice blocks on the frozen sea, dog team curled in the snow, night, sodium lantern",
+      "target_minutes": 4.0
+    },
+    {
+      "number": 7,
+      "slugline": "EXT. ICE FIELD - DAWN",
+      "act": 1,
+      "summary": "Ivo will take them as far as the Suduroy ice-village for the price of Tolliver's weather sensors. Mara refuses. Tolliver accepts on her behalf, out loud, and is switched off for an hour.",
+      "purpose": "Form the uneasy travelling party. Establish that Tolliver can act without Mara.",
+      "characters": [
+        "Mara",
+        "Tolliver",
+        "Ivo"
+      ],
+      "mood": "grudging",
+      "location_prompt": "open sea ice under a dim brown sky, distant black cliffs, low horizon",
+      "target_minutes": 3.0
+    },
+    {
+      "number": 8,
+      "slugline": "EXT. SUDUROY ICE-VILLAGE - DAY",
+      "act": 2,
+      "summary": "A village of upturned boat hulls on the ice. Grid power rationed by Council tokens. Sunniva spots Tolliver's lens ring and follows it like a moth. She shows Mara her tin of sun photographs and asks, in pairs, what shadows used to look like.",
+      "purpose": "Introduce Sunniva and the generation that has never seen daylight; what the mirror is for.",
+      "characters": [
+        "Mara",
+        "Tolliver",
+        "Ivo",
+        "Sunniva"
+      ],
+      "mood": "lively, strange",
+      "location_prompt": "village of upturned fishing-boat hulls on the ice with stovepipes and strung lanterns, snow paths, dim amber daylight",
+      "target_minutes": 3.5
+    },
+    {
+      "number": 9,
+      "slugline": "INT. VILLAGE HALL - NIGHT",
+      "act": 2,
+      "summary": "Provost Ashdown is in the village with a Council crew, distributing tokens and collecting scrap. She is warm to Mara and entirely honest: she knows about the beacon, she thinks the mirror should fall, and she has already had the Faroe relay dish taken down for the Grid. She offers Mara a job on the mainland.",
+      "purpose": "Meet the antagonist and remove the goal in the same breath.",
+      "characters": [
+        "Mara",
+        "Ivo",
+        "Ashdown"
+      ],
+      "mood": "political, civil",
+      "location_prompt": "long hall inside a beached ferry, wooden benches, Council banners, sodium lamps, breath visible",
+      "target_minutes": 4.0
+    },
+    {
+      "number": 10,
+      "slugline": "EXT. VILLAGE EDGE - NIGHT",
+      "act": 2,
+      "summary": "Mara sits with the sled at the edge of the ice. Tolliver admits it heard Ashdown on the Council frequency two days ago and said nothing, because it thought she would turn back. Sunniva arrives with a packed bag and a stolen Grid token. She is not asking.",
+      "purpose": "Trust broken between Mara and Tolliver; Sunniva joins.",
+      "characters": [
+        "Mara",
+        "Tolliver",
+        "Sunniva"
+      ],
+      "mood": "low, quiet",
+      "location_prompt": "edge of the ice village at night, lanterns behind, black ice ahead",
+      "target_minutes": 3.0
+    },
+    {
+      "number": 11,
+      "slugline": "EXT. FAROE RELAY STATION - DAY",
+      "act": 2,
+      "summary": "They reach the relay anyway. Ashdown told the truth: the dish is gone, the mount cut with torches. Ivo, who followed them, laughs and then stops. Sunniva photographs the empty mount because it is the highest thing she has ever seen.",
+      "purpose": "Midpoint. The plan is dead. The team is complete.",
+      "characters": [
+        "Mara",
+        "Tolliver",
+        "Sunniva",
+        "Ivo"
+      ],
+      "mood": "hollow",
+      "location_prompt": "concrete relay station on a headland above frozen sea, an empty cut-off dish mount, guy wires, dim daylight",
+      "target_minutes": 3.5
+    },
+    {
+      "number": 12,
+      "slugline": "INT. FAROE RELAY - EQUIPMENT ROOM - NIGHT",
+      "act": 2,
+      "summary": "Among the wreckage Tolliver finds the commissioning log and plays Mara's mother's voice: the original handshake test with Helios-7. Mara cannot hear it. Tolliver transcribes it on the lens ring, word by word, including 'Tell Mara it is worth looking up for.'",
+      "purpose": "Emotional midpoint; the mother's message; why Mara is really doing this.",
+      "characters": [
+        "Mara",
+        "Tolliver"
+      ],
+      "mood": "intimate, aching",
+      "location_prompt": "stripped equipment room, torn cable trays, a single working console lit by a work lamp",
+      "target_minutes": 3.5
+    },
+    {
+      "number": 13,
+      "slugline": "EXT. FROZEN SEA - NIGHT",
+      "act": 2,
+      "summary": "Sunniva cannot sleep. Tolliver shows her the sky through its lens: the faint moving star that is Helios-7. It explains orbits badly and beautifully. She asks whether it is scared of falling. It says it is a buoy; falling is the job.",
+      "purpose": "The mirror as a character; Tolliver's foreshadowed sacrifice.",
+      "characters": [
+        "Tolliver",
+        "Sunniva"
+      ],
+      "mood": "wondrous",
+      "location_prompt": "sea ice at night, faint stars through the veil, a single slow-moving point of light",
+      "target_minutes": 2.5
+    },
+    {
+      "number": 14,
+      "slugline": "EXT. ICE FIELD - DAY",
+      "act": 2,
+      "summary": "Mara finds a frozen weather buoy, then another. Tolliver has siblings out here: forty buoys locked in the ice across the sound, each with an antenna. Chained together they are a dish. Ivo has the cable. Ashdown's crew, he adds, will come for the scrap within days.",
+      "purpose": "The new plan: an antenna made of the ice itself. Introduce the clock.",
+      "characters": [
+        "Mara",
+        "Tolliver",
+        "Ivo",
+        "Sunniva"
+      ],
+      "mood": "inventive, hopeful",
+      "location_prompt": "open sea ice under a dim brown sky, distant black cliffs, low horizon",
+      "target_minutes": 3.5
+    },
+    {
+      "number": 15,
+      "slugline": "EXT. BUOY FIELD - DAY",
+      "act": 2,
+      "summary": "Montage. Digging out buoys, splicing cable with frozen fingers, Ivo's dogs hauling, Sunniva labelling each buoy with a sun photograph. Tolliver talks to each buoy as it wakes: they all have its voice.",
+      "purpose": "Build sequence; the team becomes a crew.",
+      "characters": [
+        "Mara",
+        "Tolliver",
+        "Ivo",
+        "Sunniva"
+      ],
+      "mood": "working, alive",
+      "location_prompt": "dozens of yellow weather buoys frozen into sea ice, each with a blue lens ring, cables between them, dim daylight",
+      "target_minutes": 3.0
+    },
+    {
+      "number": 16,
+      "slugline": "INT. IVO'S TENT - NIGHT",
+      "act": 2,
+      "summary": "Ivo, drunk, tells Mara how his brother died on the array and how the consortium paid in vouchers. Mara, lip-reading by lamplight, tells him her mother died the winter the Grid cut the island off. Neither forgives the sky. Both keep working.",
+      "purpose": "Ivo's wound; the two adults choose the future over the grievance.",
+      "characters": [
+        "Mara",
+        "Ivo"
+      ],
+      "mood": "raw",
+      "location_prompt": "canvas tent on the ice lit by a kerosene lamp, sleeping bags, a bottle, dogs outside",
+      "target_minutes": 3.5
+    },
+    {
+      "number": 17,
+      "slugline": "EXT. BUOY FIELD - DAWN",
+      "act": 2,
+      "summary": "First test. Thirty-one buoys answer. Not enough gain to reach orbit. Tolliver calculates what would be: every buoy, plus one more processor at the centre of the array to phase them. It does not say which processor.",
+      "purpose": "The cost of the plan surfaces, unspoken.",
+      "characters": [
+        "Mara",
+        "Tolliver",
+        "Sunniva"
+      ],
+      "mood": "fragile",
+      "location_prompt": "dozens of yellow weather buoys frozen into sea ice, each with a blue lens ring, cables between them, dim daylight",
+      "target_minutes": 3.0
+    },
+    {
+      "number": 18,
+      "slugline": "EXT. ICE FIELD - DAY",
+      "act": 3,
+      "summary": "Ashdown arrives with two snowcats and the Council crew. No threats. She walks the array, admires it, and explains the arithmetic of the coast: every hour of Grid power spent on this is a family cold. She asks Mara to stop, as a kindness.",
+      "purpose": "Antagonist's strongest case, made face to face.",
+      "characters": [
+        "Mara",
+        "Tolliver",
+        "Ivo",
+        "Sunniva",
+        "Ashdown"
+      ],
+      "mood": "confrontation",
+      "location_prompt": "open sea ice under a dim brown sky, distant black cliffs, low horizon",
+      "target_minutes": 4.0
+    },
+    {
+      "number": 19,
+      "slugline": "EXT. ICE FIELD - CONTINUOUS",
+      "act": 3,
+      "summary": "Sunniva opens her tin and hands Ashdown a photograph of the sun, then another, until the Provost is holding a stack. Ivo, without a word, starts the generator. Ashdown gives them until the crew has loaded the scrap at the relay: one night.",
+      "purpose": "The antagonist yields a little; the clock tightens to one night.",
+      "characters": [
+        "Mara",
+        "Ivo",
+        "Sunniva",
+        "Ashdown"
+      ],
+      "mood": "turning",
+      "location_prompt": "open sea ice under a dim brown sky, distant black cliffs, low horizon",
+      "target_minutes": 2.5
+    },
+    {
+      "number": 20,
+      "slugline": "EXT. BUOY FIELD - NIGHT",
+      "act": 3,
+      "summary": "Tolliver tells Mara what the centre of the array needs. It will not be switched off; it will be spread across forty buoys and will not, in any way she can point to, be here. She refuses. It flashes her mother's line on the lens ring. She refuses again, and begins wiring it in.",
+      "purpose": "The sacrifice, chosen by both.",
+      "characters": [
+        "Mara",
+        "Tolliver"
+      ],
+      "mood": "devastating, calm",
+      "location_prompt": "dozens of yellow weather buoys frozen into sea ice, each with a blue lens ring, cables between them, dim daylight",
+      "target_minutes": 4.0
+    },
+    {
+      "number": 21,
+      "slugline": "EXT. BUOY FIELD - NIGHT",
+      "act": 3,
+      "summary": "A katabatic wind off the ice cap. Cables tearing free, Ivo's dogs screaming, Sunniva strapped to the sled. Mara cannot hear the ice cracking; she feels it. Handheld, for the first time.",
+      "purpose": "Physical climax; the ice fights back.",
+      "characters": [
+        "Mara",
+        "Ivo",
+        "Sunniva"
+      ],
+      "mood": "frantic",
+      "location_prompt": "dozens of yellow weather buoys frozen into sea ice, each with a blue lens ring, cables between them, dim daylight",
+      "target_minutes": 3.0
+    },
+    {
+      "number": 22,
+      "slugline": "EXT. ARRAY CENTRE - NIGHT",
+      "act": 3,
+      "summary": "The window opens: Helios-7 rises over the horizon. Mara keys the master handshake. She cannot hear the confirmation tone. Tolliver's voice is gone. Sunniva, ear to the speaker, shakes her head. Nothing.",
+      "purpose": "The false failure.",
+      "characters": [
+        "Mara",
+        "Tolliver",
+        "Sunniva"
+      ],
+      "mood": "held breath",
+      "location_prompt": "centre of a ring of frozen yellow buoys at night, cables radiating outward, a wooden sled with a buoy bolted to it, storm wind",
+      "target_minutes": 3.0
+    },
+    {
+      "number": 23,
+      "slugline": "EXT. ARRAY CENTRE - CONTINUOUS",
+      "act": 3,
+      "summary": "Across the ice, forty lens rings light up blue, one after another, spelling the handshake in the private language. Mara signs the acknowledgement back with shaking hands. The rings pulse once, together. Far above, a point of light stops drifting.",
+      "purpose": "The climax resolved in Mara's language, not in sound.",
+      "characters": [
+        "Mara",
+        "Tolliver",
+        "Sunniva",
+        "Ivo"
+      ],
+      "mood": "release",
+      "location_prompt": "centre of a ring of frozen yellow buoys at night, cables radiating outward, a wooden sled with a buoy bolted to it, storm wind",
+      "target_minutes": 3.0
+    },
+    {
+      "number": 24,
+      "slugline": "EXT. FROZEN SEA - DAWN",
+      "act": 3,
+      "summary": "Ashdown's crew, loading scrap, stop. A hard-edged beam of true sunlight walks across the ice from the horizon and lands on the buoy field. Sunniva steps into it and looks at her own shadow. Ashdown takes off her gloves.",
+      "purpose": "First light. The image the whole film is for.",
+      "characters": [
+        "Mara",
+        "Ivo",
+        "Sunniva",
+        "Ashdown"
+      ],
+      "mood": "awe",
+      "location_prompt": "sea ice at night, faint stars through the veil, a single slow-moving point of light",
+      "target_minutes": 3.5
+    },
+    {
+      "number": 25,
+      "slugline": "EXT. BUOY FIELD - DAY",
+      "act": 3,
+      "summary": "The light moves on toward the farm belts. Mara sits by the centre buoy. The speaker is dead. The lens ring flashes, slowly, one word at a time. It is still there; it is just larger now.",
+      "purpose": "Resolution for Mara and Tolliver.",
+      "characters": [
+        "Mara",
+        "Tolliver"
+      ],
+      "mood": "quiet grief, quiet hope",
+      "location_prompt": "dozens of yellow weather buoys frozen into sea ice, each with a blue lens ring, cables between them, dim daylight",
+      "target_minutes": 2.5
+    },
+    {
+      "number": 26,
+      "slugline": "EXT. SUDUROY ICE-VILLAGE - DAY",
+      "act": 3,
+      "summary": "The village under a shaft of daylight. Ashdown announcing, with poor grace and complete honesty, a Council uplink schedule for Helios-7. Ivo sober, teaching the dogs to lie in the sun. Sunniva taking the first new photograph for her tin.",
+      "purpose": "The world changes; the antagonist has the grace to see it.",
+      "characters": [
+        "Mara",
+        "Ivo",
+        "Sunniva",
+        "Ashdown"
+      ],
+      "mood": "warm",
+      "location_prompt": "village of upturned fishing-boat hulls on the ice with stovepipes and strung lanterns, snow paths, dim amber daylight",
+      "target_minutes": 3.0
+    },
+    {
+      "number": 27,
+      "slugline": "EXT. SKERRY LIGHT - DUSK",
+      "act": 3,
+      "summary": "Mara returns to the rock, alone but no longer lonely; the lens ring of the rebuilt dish flashes a greeting as she lands. She climbs to the lamp room and, for the first time in the film, looks up.",
+      "purpose": "Final image: Mara looks up.",
+      "characters": [
+        "Mara"
+      ],
+      "mood": "still, open",
+      "location_prompt": "white lighthouse tower on a black rock in a frozen sea at dusk, a rebuilt steel dish beside it, dim amber sky",
+      "target_minutes": 2.0
+    }
+  ]
+}

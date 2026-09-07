@@ -1,0 +1,67 @@
+# AFTERLIGHT - production configuration.
+# Run:  aimovie -p productions/afterlight/movie.yaml budget   (estimate first)
+#       aimovie -p productions/afterlight/movie.yaml run      (everything)
+#
+# The story bible, outline and the first three scenes are already on disk in
+# 01_development/; the develop stage keeps them and writes the remaining scenes.
+# For a no-cost dry run of the whole pipeline use movie.preview.yaml instead.
+
+title: Afterlight
+logline: >-
+  Nine years after a dust veil dimmed the sun, a deaf lighthouse engineer and the
+  salvaged weather-buoy AI she rebuilt must cross a frozen Atlantic to re-aim the
+  last orbital mirror before it falls, and before the world decides it prefers the dark.
+format: feature
+target_runtime_minutes: 95
+genre: science-fiction drama / survival
+tone: quiet, cold, tender; wonder earned slowly
+visual_style: >-
+  Anamorphic 35mm. Dust-veil daylight is a dim amber-brown, never blue; interiors are
+  tungsten and sodium lamps. Wide, still frames on the ice; handheld only when Mara is
+  afraid. Faces lit from below by the buoy's blue lens ring.
+music_style: >-
+  Sparse felt piano, solo cello, low analog synth drones, a bowed-metal motif for the
+  mirror. No percussion until the first light.
+language: English
+
+resolution: [1920, 1080]
+fps: 24
+max_shot_seconds: 8
+min_shot_seconds: 2
+workers: 6
+seed: 2081
+
+providers:
+  text: anthropic        # story, outline, screenplay, shot lists   -> ANTHROPIC_API_KEY
+  image: openai          # keyframes                                 -> OPENAI_API_KEY
+  video: replicate       # image-to-video clips                      -> REPLICATE_API_TOKEN
+  voice: elevenlabs      # dialogue                                  -> ELEVENLABS_API_KEY
+  music: replicate       # score cues                                -> REPLICATE_API_TOKEN
+
+models:
+  text: claude-opus-5
+  text_effort: high
+  image: gpt-image-1
+  video: minimax/video-01
+  music: meta/musicgen
+  voice: eleven_multilingual_v2
+
+# Character -> ElevenLabs voice id. Leave empty to use the provider default voice.
+voices:
+  Mara: ""
+  Tolliver: ""
+  Ivo: ""
+  Sunniva: ""
+  Ashdown: ""
+
+# Unit prices for the pre-flight budget estimate (USD). Update to your vendors' rates.
+pricing:
+  text_input_per_mtok: 5.0
+  text_output_per_mtok: 25.0
+  image_per_call: 0.08
+  video_per_second: 0.10
+  voice_per_1k_chars: 0.20
+  music_per_minute: 0.05
+
+credits:
+  - "made with aimovie"

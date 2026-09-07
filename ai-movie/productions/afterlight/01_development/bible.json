@@ -1,0 +1,62 @@
+{
+  "title": "Afterlight",
+  "logline": "Nine years after a dust veil dimmed the sun, a deaf lighthouse engineer and the salvaged weather-buoy AI she rebuilt must cross a frozen Atlantic to re-aim the last orbital mirror before it falls, and before the world decides it prefers the dark.",
+  "genre": "science-fiction drama / survival",
+  "tone": "Quiet, cold, tender. Wonder is earned slowly and paid for. Humour comes from Tolliver and is never at Mara's expense.",
+  "theme": "What we owe the people who come after us; the difference between hearing and listening.",
+  "world": "2081. Nine years ago the Halvard mining consortium fractured a near-Earth asteroid and the debris, ground fine by a decade of collisions, settled into a veil that cuts sunlight by forty percent. The North Atlantic froze to the Faroes. High-latitude farming collapsed; the mainland runs on geothermal 'Grid' power rationed by the Council at Ardnamurchan. Before it went bankrupt the consortium built the Helios Array: twelve orbital mirrors meant to focus sunlight onto farm belts. Eleven have already tumbled out of orbit. Helios-7 is the last, and it still answers a maintenance handshake from its commissioning station: the Skerry Light, a Hebridean lighthouse converted into an uplink relay, where Mara Kinnaird's mother was station engineer. Technology is patched and old: paper maps, diesel, salvaged buoys, one working satellite phone on the whole coast. Nobody under twelve remembers a blue sky.",
+  "visual_style": "Anamorphic 35mm with heavy halation. Daylight under the veil is dim amber-brown and directionless; the sun is a pale coin you can look at. Interiors are tungsten and sodium. Wide, still frames on the ice, the horizon low in the frame; handheld only when Mara is frightened. Faces lit from below by Tolliver's blue lens ring. Colour temperature warms only in the final act.",
+  "music_style": "Sparse felt piano, solo cello, low analog synth drones. A bowed-metal motif for the mirror. No percussion until the first light lands.",
+  "characters": [
+    {
+      "name": "Mara",
+      "role": "protagonist",
+      "age": "34",
+      "description": "Mara Kinnaird keeps the Skerry Light alone since her mother died. Deaf since a childhood fever, she reads lips, signs, and types on a wrist-slate; she fixes machines because they answer. She is competent, dry, and quietly terrified of needing anyone.",
+      "arc": "From doing everything alone to letting herself be heard, and letting others carry part of the weight.",
+      "visual_prompt": "woman, 34, Scottish, cropped dark hair with grey at one temple, pale weathered face, grey eyes, thin white scar through left eyebrow, faded orange survival parka with reflective tape, fingerless wool gloves, a wrist-slate strapped over the left sleeve",
+      "voice": "low, dry, unhurried; the flat vowels of someone who learned to speak by feel; speaks rarely and never raises her voice",
+      "voice_id": ""
+    },
+    {
+      "name": "Tolliver",
+      "role": "ally",
+      "age": "11 years since commissioning",
+      "description": "A NOAA-class weather buoy Mara pulled off the ice and rebuilt. Talks through a cracked speaker and, for Mara, by flashing text and colour on its lens ring: their private language. Curious about everything, incapable of lying well, secretly aware of things it has not told her.",
+      "arc": "From following its mission to choosing a person over it, and learning it can still be itself inside something larger.",
+      "visual_prompt": "rusted yellow spherical weather buoy the size of a beach ball, single glowing blue lens ring on its front, dented steel cage, trailing sensor cables, bolted onto a wooden dog-sled with runners",
+      "voice": "warm, slightly synthetic, quick and curious; pauses before hard truths; occasional radio-crackle on consonants",
+      "voice_id": ""
+    },
+    {
+      "name": "Ivo",
+      "role": "ally / rival",
+      "age": "51",
+      "description": "Ivo Brandt flew survey drones for the consortium and now scavenges the frozen sea with a dog team. He blames the array for everything and is not entirely wrong. Loud, generous, drunk more often than he admits.",
+      "arc": "From cursing the sky to helping raise a mirror, for a child he barely knows.",
+      "visual_prompt": "broad man, 51, Norwegian, wind-burned face, grey beard stiff with frost, missing two fingers on his right hand, sealskin overcoat over a consortium flight jacket with the patch torn off, snow goggles pushed up on his forehead",
+      "voice": "big, gravelly, Norwegian accent, laughs at the wrong moments",
+      "voice_id": ""
+    },
+    {
+      "name": "Sunniva",
+      "role": "ally",
+      "age": "11",
+      "description": "A child from the ice-village at Suduroy who collects photographs of the sun from before the veil in a tin box. She has never seen a shadow with a hard edge. She attaches herself to Mara and will not be sent home.",
+      "arc": "From collecting other people's light to standing in her own.",
+      "visual_prompt": "girl, 11, Faroese, round face, chapped cheeks, white-blonde hair in two braids under a red knitted hat with a pompom, oversized grey wool coat, carrying a dented biscuit tin on a strap",
+      "voice": "bright, blunt, fast, Faroese lilt; asks questions in pairs",
+      "voice_id": ""
+    },
+    {
+      "name": "Ashdown",
+      "role": "antagonist",
+      "age": "60",
+      "description": "Provost Helen Ashdown chairs the Mainland Council. She watched the sky-chasers spend the last good years and the last good money on mirrors while people froze. She wants Helios-7 to fall so the coast will finally accept the dark, dig in, and live. She is kind, tired, and certain.",
+      "arc": "She does not change; the world changes around her, and she has the grace to see it.",
+      "visual_prompt": "woman, 60, tall, silver hair pulled back tight, deep-set dark eyes, long charcoal wool coat with a council chain of office, leather gloves, a cane she does not need",
+      "voice": "measured, warm, patient; a schoolteacher's authority; never hurries",
+      "voice_id": ""
+    }
+  ]
+}

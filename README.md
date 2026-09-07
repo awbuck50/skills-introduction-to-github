@@ -12,5 +12,19 @@ Remember, it's self-paced so feel free to take a break! ☕️
 
 ---
 
+## 🎬 ai-movie
+
+This repository also hosts **[ai-movie](ai-movie/README.md)**: a pipeline that takes a
+logline and produces a full-length film with generative AI, from story bible and
+screenplay through keyframes, video, voices and score to a finished MP4 with subtitles.
+It ships with *AFTERLIGHT*, an original 27-scene feature, and runs end to end offline:
+
+```bash
+cd ai-movie && pip install -r requirements.txt
+python -m aimovie -p productions/afterlight/movie.preview.yaml run --scenes 1-3
+```
+
+---
+
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 
